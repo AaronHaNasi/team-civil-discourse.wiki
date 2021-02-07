@@ -1,0 +1,51 @@
+# Stephen Kiser Journal 
+
+## 01/17/21 (1 Hours) 
+Completed course introductory tasks (videos, profile pictures, Zenhub, etc)
+
+## 01/20/21 (0.5 hours)
+Met with client and team for the first time. 
+
+## 01/22/21 (1.5 hours)
+Zoom meeting with team 
+
+## Week 1 Total - 3 Hours 
+
+***
+***
+***
+
+## 01/27/21 (3 Hours) 
+Spun up DynamoDB Table and interacting Lambda to check feasibility for a database system that both stores the data scraped as well as acts as a caching stage so everything can be event-driven and serverless (updated on request, not by a persistent server)
+
+## 01/28/21 (1 hours)
+Tooled around with Dynamo's options for limiting throughput and setting price caps to protect the client from overspending
+
+## 01/31/21 (0.5 hours)
+Filled out my section on the Prospectus
+
+## Week 2 Total - 4.5 Hours 
+
+
+***
+***
+***
+
+
+## 02/03/21 (0.5 Hours) 
+Met with Professor Engelsma to go over Prospectus
+
+## 02/05/21 (2 Hours) 
+Met with Sponsor for bi-weekly touch base, got action items for each party defined.
+Got pricing estimates in AWS for DynamoDB Table (less than $3 month even at expected peak usage)
+
+## 02/06/21 (2 Hours) 
+Went over News Scraping APIs and methodology with team
+
+## Week 3 Total - 4.5 Hours 
+
+
+***
+***
+***
+

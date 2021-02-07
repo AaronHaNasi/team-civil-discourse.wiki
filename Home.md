@@ -1,1 +1,1 @@
-Welcome to the team-civil-discourse wiki!
+Welcome to the team-civil wiki!

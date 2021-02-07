@@ -1,0 +1,65 @@
+# Aaron Bager Journal 
+
+## 01/16/21 (1.5 Hours) 
+Started development journal.
+Watched videos, read syllabus, schedule, and course info document.
+
+## 01/18/21 (1 Hours)
+Researched into web scraping for article script. 
+
+## 01/20/21 (0.5 Hours)
+Met with client and team for the first time. 
+
+## 01/22/21 (1.25 Hours)
+Filled out Photo Release Form
+Zoom meeting with team 
+
+## 01/27/21 ( 1 Hours )
+
+Reached out to client and previous team for additional info.
+Started work on prospectus
+
+## 01/31/21 ( 0.25 Hours)
+
+More work on prospectus 
+
+## 02/01/21 ( 0.75 Hours )
+ 
+Finalizing prospectus 
+Organizing wiki 
+
+## 02/03/21 ( 0.5 Hours )
+Prospectus Meeting
+
+## 02/04/21 ( 4 Hours )
+Looking into APIs for news article gathering; bing news search, newsapi, usearch, media stack, possibly using a single source for articles. 
+
+looking into WCAG 2.0, and Grand Valley State University Policies on website accessibility
+
+looking into population APIs; settled on census.gov, got API key 
+
+browsing code 
+
+Researching prices of heroku vs amazon AWS
+
+Writing up itinerary for meeting with client 
+
+## 02/05/21 ( 3.25 Hours )
+
+Meeting with client.
+
+Emailed previous team to check on access of resources.
+
+Looking into news article back ends 
+
+Experimented with census.gov api, managed to write small script for proof of concept 
+
+## 02/06/21 (3.5 Hours) 
+
+Researched into pulling requests from New York Times, discovered New York Times Article Search API
+
+Worked with Josh to get into Heroku app 
+
+Talked with group over article scraping: going to try to use newsapi and try to cache articles instead of making constant calls 
+
+## Total 18.50 Hours 
