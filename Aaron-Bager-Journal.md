@@ -68,4 +68,4 @@ Feasability Study
 
 Fixing issues with zenhub and github 
 
-## Total 18.50 Hours 
+## Total 20.50 Hours 
