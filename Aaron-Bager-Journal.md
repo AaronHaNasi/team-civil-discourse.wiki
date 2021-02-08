@@ -62,10 +62,16 @@ Worked with Josh to get into Heroku app
 
 Talked with group over article scraping: going to try to use newsapi and try to cache articles instead of making constant calls 
 
-## 02/07/21 (4 hours)
+## 02/07/21 (4 Hours)
 
-Feasability Study
+Feasibility Study
 
 Fixing issues with zenhub and github 
 
-## Total 24.50 Hours 
+## 02/08/21 (6 Hours)
+
+Completing Feasibility Study
+
+Feasibility Presentation 
+
+## Total 30.50 Hours 
