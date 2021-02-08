@@ -1,5 +1,5 @@
 # Deliverables
-* [Prospectus](https://github.com/AaronHaNasi/team-civil/wiki/Prospectus)
+* [Prospectus](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Prospectus)
 # Journals 
 * [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Aaron-Bager-Journal)
 * [Stephen Kiser Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Stephen-Kiser-Journal)
