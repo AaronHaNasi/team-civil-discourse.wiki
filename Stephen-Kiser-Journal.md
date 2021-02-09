@@ -49,3 +49,14 @@ Went over News Scraping APIs and methodology with team
 ***
 ***
 
+
+## 02/08/21 (4.5 Hours) 
+Worked on Feasibility Report
+
+## Week 4 Total - 4.5 Hours 
+
+
+***
+***
+***
+
