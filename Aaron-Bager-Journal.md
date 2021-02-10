@@ -74,4 +74,6 @@ Completing Feasibility Study
 
 Feasibility Presentation 
 
-## Total 30.50 Hours 
+## 02/09/21 (1.5 Hours)
+
+## Total 32.00 Hours 
