@@ -76,4 +76,10 @@ Feasibility Presentation
 
 ## 02/09/21 (1.5 Hours)
 
-## Total 32.00 Hours 
+Team meeting to go over presentation
+
+## 02/10/21 (1 hours)
+
+Class, presentation
+
+## Total 33.00 Hours 
