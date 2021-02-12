@@ -86,4 +86,4 @@ Class, presentation
 
 Got initial python script for newsAPI call
 
-## Total 33.00 Hours 
+## Total 34.00 Hours 
