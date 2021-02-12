@@ -78,8 +78,12 @@ Feasibility Presentation
 
 Team meeting to go over presentation
 
-## 02/10/21 (1 hours)
+## 02/10/21 (1 Hours)
 
 Class, presentation
+
+## 02/11/21 (1 Hours)
+
+Got initial python script for newsAPI call
 
 ## Total 33.00 Hours 
