@@ -90,4 +90,8 @@ Got initial python script for newsAPI call
 
 Added more to Python script
 
-## Total 34.50 Hours 
+## 02/13/21 (2 Hours)
+
+Messing with Queries on newsAPI: It doesn't seem to like domains being specified. Going to try and see if specifying them in a different field will give better results. 
+
+## Total 36.50 Hours 
