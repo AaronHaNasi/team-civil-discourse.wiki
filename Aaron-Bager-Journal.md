@@ -86,4 +86,8 @@ Class, presentation
 
 Got initial python script for newsAPI call
 
-## Total 34.00 Hours 
+## 02/12/21 (0.5 Hours)
+
+Added more to Python script
+
+## Total 34.50 Hours 
