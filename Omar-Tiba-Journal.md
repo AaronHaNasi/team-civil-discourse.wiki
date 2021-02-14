@@ -33,4 +33,10 @@ Began downloading necessary packages.
 ## 02/05/2021 (1 hour)
 Second meeting with client. Discussed implementing WCAG guidelines to the website, as well as roads to go down for web scraping.
 
-## Total 8.75 hours
+## 02/07/2021 (2 hours)
+Worked on feasibility report
+
+## 02/09/2021 (1.5 hours)
+Met with team to discuss and practice feasibility presentation 
+
+## Total 10.25 hours
