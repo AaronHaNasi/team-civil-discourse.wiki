@@ -53,13 +53,14 @@ Went over News Scraping APIs and methodology with team
 ## 02/08/21 (4.5 Hours) 
 Worked on Feasibility Report
 
-## 02/09/21 (1.5 Hours) 
+## 02/09/21 (2.5 Hours) 
 Went over Feasibility Report & Presentation with Team
+Spun up example DynamoDB Table
 
 ## 02/10/21 (1.5 Hours) 
 Presented Feasibility Report to class
 
-## Week 4 Total - 7.5 Hours 
+## Week 4 Total - 8.5 Hours 
 
 
 ***
