@@ -39,4 +39,8 @@ Worked on feasibility report
 ## 02/09/2021 (1.5 hours)
 Met with team to discuss and practice feasibility presentation 
 
-## Total 10.25 hours
+## 02/14/2021 (4.5 hours)
+Worked with Nick on developing python script to parse json data from NewsAPI. Also spent time learning how to use the NewsAPI and implement in the python script so we can pull new data. 
+
+Looked into Boto3 and AWS s3 buckets and how that would be used with the python script to store data objects.
+## Total 14.75 hours
