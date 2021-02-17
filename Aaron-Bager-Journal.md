@@ -98,4 +98,4 @@ Messing with Queries on newsAPI: It doesn't seem to like domains being specified
 
 Worked on gettting lambda function for caching articles set up 
 
-## Total 36.50 Hours 
+## Total 38.50 Hours 
