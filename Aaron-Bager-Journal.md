@@ -94,4 +94,8 @@ Added more to Python script
 
 Messing with Queries on newsAPI: It doesn't seem to like domains being specified. Going to try and see if specifying them in a different field will give better results. 
 
+## 02/16/21 (2 Hours)
+
+Worked on gettting lambda function for caching articles set up 
+
 ## Total 36.50 Hours 
