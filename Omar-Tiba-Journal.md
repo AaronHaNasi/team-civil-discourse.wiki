@@ -56,4 +56,5 @@ Created a new file called ArticleCard using makeStyles which is a custom html co
 
 ## 2/18/2021 (2 hours)
 Worked more on formatting ArticleCard component and trying to display article data to the website. 
+
 ## Total 23.75 hours
