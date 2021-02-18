@@ -98,10 +98,12 @@ Messing with Queries on newsAPI: It doesn't seem to like domains being specified
 
 Worked on gettting lambda function for caching articles set up 
 
-## 02/17/21 (4 Hours)
+## 02/17/21 (4.5 Hours)
 
 Met with client. Collaborated with Stephen on lambda functions
 
 Worked on spinning up website locally 
 
-## Total 42.50 Hours 
+Assisted Omar and Nick with spinning app up
+
+## Total 43.0 Hours 
