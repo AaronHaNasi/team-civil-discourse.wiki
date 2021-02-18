@@ -43,4 +43,17 @@ Met with team to discuss and practice feasibility presentation
 Worked with Nick on developing python script to parse json data from NewsAPI. Also spent time learning how to use the NewsAPI and implement in the python script so we can pull new data. 
 
 Looked into Boto3 and AWS s3 buckets and how that would be used with the python script to store data objects.
-## Total 14.75 hours
+
+2/17/2021 (7 hours)
+Had our third biweekly meeting with our sponsor. Discussed current progress and future fact checking we'll be doing. 
+
+More research into JavaScript and how to parse a JSON file in JavaScript. Used a dummy file with data similar to how we will be receiving it in the future to see if data was correctly parsed. 
+
+Downloaded and installed npm with node, express, and request libraries to run and test JavaScript code for the website.
+* Did additional research into js express methods. 
+
+Created a new file called ArticleCard using makeStyles which is a custom html component used to display data for the articles we scrap. In the future this will probably be changed to a more interactive and nicer looking component. For now it is being used to show we can display data correctly.
+
+2/18/2021 (2 hours)
+Worked more on formatting ArticleCard component and trying to display article data to the website. 
+## Total 23.75 hours
