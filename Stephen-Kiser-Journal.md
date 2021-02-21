@@ -67,3 +67,22 @@ Presented Feasibility Report to class
 ***
 ***
 
+
+## 02/16/21 (5 Hours) 
+Set up Team Members AWS IAM Roles and configured account credentials
+Set up S3 Bucket for cached articles & associated IAM Roles
+Set up Lambda Functions & associated IAM Roles
+Set up DynamoDB Table for Country Attributes
+
+## 02/19/21 (2.5 Hours) 
+Showed Omar & Nick through previous teams app structure
+Talked Omar through re-configuring header (removed Login button, moved "about us" page, added back button)
+
+
+
+## Week 5 Total - 8.5 Hours 
+
+
+***
+***
+***
