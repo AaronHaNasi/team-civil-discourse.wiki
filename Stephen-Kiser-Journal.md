@@ -74,13 +74,18 @@ Set up S3 Bucket for cached articles & associated IAM Roles
 Set up Lambda Functions & associated IAM Roles
 Set up DynamoDB Table for Country Attributes
 
-## 02/19/21 (2.5 Hours) 
+## 02/17/21 (3.5 Hours) 
+Call with sponsor
+Team meeting discussing app structure
+Worked on Lambdas with Aaron
+
+## 02/18/21 (2.5 Hours) 
 Showed Omar & Nick through previous teams app structure
 Talked Omar through re-configuring header (removed Login button, moved "about us" page, added back button)
 
 
 
-## Week 5 Total - 7.5 Hours 
+## Week 5 Total - 10 Hours 
 
 
 ***
