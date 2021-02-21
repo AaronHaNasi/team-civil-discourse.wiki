@@ -80,7 +80,7 @@ Talked Omar through re-configuring header (removed Login button, moved "about us
 
 
 
-## Week 5 Total - 8.5 Hours 
+## Week 5 Total - 7.5 Hours 
 
 
 ***
