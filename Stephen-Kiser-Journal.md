@@ -87,6 +87,7 @@ Talked Omar through re-configuring header (removed Login button, moved "about us
 Fixed Lambda code bug with HTTP Requests.
 On call with team working on NewsAPI. Ended up running circles with MongoDB. 
 Previous team left **A LOT** of bloat, all over the project.
+* Discovered previous team had faux-security. Frontend locked down, backend entirely exposed.
 * Multiple duplicates of the same database, slightly varying data. Only 1 in use. That 1 was hidden.
 * Created documentation for all the previous teams code. 
 * Cleaned up dead code from previous team.
