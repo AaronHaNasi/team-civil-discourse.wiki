@@ -89,8 +89,11 @@ On call with team working on NewsAPI. Ended up running circles with MongoDB.
 Previous team left **A LOT** of bloat, all over the project.
 * Discovered previous team had faux-security. Frontend locked down, backend entirely exposed.
 * Multiple duplicates of the same database, slightly varying data. Only 1 in use. That 1 was hidden.
-* Created documentation for all the previous teams code. 
-* Cleaned up dead code from previous team.
+* Previous team had no documentation or comments for their code/project
+* Previous team had multiple files and functions that were dead code and unused (red herrings)
+
+Cleaned up dead code from previous team.
+Created documentation for all the previous teams code. 
 
 ## Week 5 Total - 18 Hours 
 
