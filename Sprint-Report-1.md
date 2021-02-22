@@ -57,7 +57,7 @@ The next step I see for the frontend is waiting for the transition from mongoDB 
 
 ## Update of Burndown chart
 
-
+![Sprint 1 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/Burndown%20Chart.PNG)
 
 
 
