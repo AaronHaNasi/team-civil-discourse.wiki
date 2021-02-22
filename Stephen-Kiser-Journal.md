@@ -83,9 +83,15 @@ Worked on Lambdas with Aaron
 Showed Omar & Nick through previous teams app structure
 Talked Omar through re-configuring header (removed Login button, moved "about us" page, added back button)
 
+## 02/22/21 (8 Hours) 
+Fixed Lambda code bug with HTTP Requests.
+On call with team working on NewsAPI. Ended up running circles with MongoDB. 
+Previous team left **A LOT** of bloat, all over the project.
+* Multiple duplicates of the same database, slightly varying data. Only 1 in use. That 1 was hidden.
+* Created documentation for all the previous teams code. 
+* Cleaned up dead code from previous team.
 
-
-## Week 5 Total - 10 Hours 
+## Week 5 Total - 18 Hours 
 
 
 ***
