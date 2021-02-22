@@ -68,3 +68,4 @@ The next step I see for the frontend is waiting for the transition from mongoDB 
 
 
 ## Conclusion   
+Our Scrum/Agile implementation is one area that we have yet to become familiar with, but we hope that in the coming sprints, as we create, work on, and complete more tasks, we will be able to dial this in to provide a more accurate Burndown represenation.
