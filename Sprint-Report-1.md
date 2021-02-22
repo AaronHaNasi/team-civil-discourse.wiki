@@ -66,7 +66,7 @@ To fix the setbacks that occurred in the previous sprint, I have already begun d
 The next step I see for the frontend is waiting for the transition from mongoDB to DynamoDB. Then we can start pulling more article data and move away from proof of concept. In the meantime I can work on getting the visuals for the article component on the website looking a lot nicer and presentable.  
 
 ### Nicholas Sheehan
-I will continue to help develop the frontend of the project. Working on visual aspects of the project and displaying more article data to the map.
+I will continue to help develop the frontend of the project. Working on visual aspects of the project and displaying more article data to the map. I will also be fact checking the data in the project to make sure everything displayed on the project is accurate.
 
 
 ## Update of Burndown chart
