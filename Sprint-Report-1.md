@@ -10,8 +10,7 @@ Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan
 I intended to get all of the AWS services set up (S3, DynamoDB, Lambda, API Gateway), with associated IAM roles, as well as begin migrating MongoDB data into Dynamo. Also I wanted to have AWS credentials created for all of our developers to have access to the specific services in question.
 
 ### Omar Tiba
-
-
+For sprint 1 I was going to work on the front end of the project. Some tasks include making a JSON parser which would interpret the data received from NEWSapi, displaying NEWSapi data to a single country to start proof of concept, and begin setting up the framework for receiving data from our S3 bucket. 
 ## Progress Reflection
 
 ### Aaron Bager
@@ -22,7 +21,7 @@ I hoped to get a python script written, then
 I was able to get most of my tasks completed, all except for the API Gateway, and then our team ran into a snag with MongoDB, as mentioned by the other developers, that blocked my starting of data migration.
 
 ### Omar Tiba
-
+I was able to build the JSON parser, but ran into issues with MongoDB that prevented me from properly storing new data from the JSON file(more info in Problems Encountered). With the help of Aaron and Stephen we eventual were able to display some article data to the website and have it redirect to the article in question when clicked on.   
 ## Problems Encountered
 
 ### Aaron Bager
@@ -31,7 +30,7 @@ I was able to get most of my tasks completed, all except for the API Gateway, an
 Essentially, the previous group left duplicates of their Database present in MongoDB on the front page, with the actual active Database nested beneath a few layers. We spent many hours trying to figure out why our MongoDB calls weren't working, and this consumed much of our allocated worktime, and acted as a blocker for migrating the data, on top of the time consumption.
 
 ### Omar Tiba
-
+While Stephen was working on migrating over to DynamoDB, I decided to continue using the current MongoDB to store article data and create a proof of concept for how we would pull from a database and print it to the website. However, it turns out the last group had multiple nonworking databases which were exact copies of the working database. The real database we were supposed to be using and editing to receive data was hidden below in a tab called "map" which we assumed to be sample data, since the 4 fake databases were in a tab called "data". This caused us to waste many hours of our time trying to figure out why our new data was not being stored/printed. 
 ## Projected Progress
 
 ### Aaron Bager
