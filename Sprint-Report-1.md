@@ -50,7 +50,7 @@ While Stephen was working on migrating over to DynamoDB, I decided to continue u
 To fix the setbacks that occurred in the previous sprint, I have already begun documenting the previous teams code, as well as plugging some of the security flaws as I discover them. With the documentation, this was already accounted for in our sprint planning (for a later sprint), so thankfully this is simply a reorganization of our pre-existing schedule. As for the security flaws, we will be having a meeting with our sponsor, as these security flaws are related to a featureset (an admin portal) that we do not believe he was even aware existed, so it may be desirable to him for us to simply block off the affected featureset.
 
 ### Omar Tiba
-
+The next step I see for the frontend is waiting for the transition from mongoDB to DynamoDB. Then we can start pulling more article data and move away from proof of concept. In the meantime I can work on getting the visuals for the article component on the website looking a lot nicer and presentable.  
 
 
 
