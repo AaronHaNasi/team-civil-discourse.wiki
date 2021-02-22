@@ -54,7 +54,14 @@ Downloaded and installed npm with node, express, and request libraries to run an
 
 Created a new file called ArticleCard using makeStyles which is a custom html component used to display data for the articles we scrap. In the future this will probably be changed to a more interactive and nicer looking component. For now it is being used to show we can display data correctly.
 
-## 2/18/2021 (2 hours)
+## 2/18/2021 (4.75 hours)
 Worked more on formatting ArticleCard component and trying to display article data to the website. 
 
-## Total 23.75 hours
+Met with Stephen later in the day to help me understand the code a little better. We also ended up getting rid of the login button and moved the about us button to the header. Added a back button to the header as well. 
+
+## 2/19/2021 (1.5 hour)
+Trying to continue storing and print new data from the mongoDB. Doing research into potential fixes.
+
+## 2/21/2021 (8 hours)
+Met with the whole group to flush out the issues with displaying our article data from the mongoDB. Turns out there were multiple databases and we were updating the wrong one. After successfully displaying some article information, we updated ArticleCard to have the title link to the actual article.   
+## Total 36.00 hours
