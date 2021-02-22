@@ -108,7 +108,9 @@ Assisted Omar and Nick with spinning app up
 
 ## 02/21/21 (7 Hours) 
 
-Worked on front end
+Worked on front end - got initial article display through a workaround to be fixed on migration to DynamoDB, mongodb was causing us a lot of issues. 
+
+Got backend script working in AWS lambda
 
 Met with group 
 
