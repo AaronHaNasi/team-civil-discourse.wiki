@@ -23,4 +23,14 @@ Group meeting to discuss the feasibility report
 
 02/14/21 (~2 hours)
 Worked with Omar to develop the python script for the newsAPI parsing
-11.5 Hours total
+
+2/17/21 (2 hours)
+Meeting with sponsor and JavaScript practice
+
+2/18/21 (2 hours)
+Meeting with Omar and Stephen to discuss the current structure of the app
+
+2/21/21 (6.5 Hours)
+Team meeting To fix bugs and implement the remaining features for sprint one, I had to leave the meeting early to work on other assignments
+
+22 Hours total
