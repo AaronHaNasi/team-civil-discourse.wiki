@@ -17,7 +17,8 @@ I intended to get all of the AWS services set up (S3, DynamoDB, Lambda, API Gate
 ### Omar Tiba
 For sprint 1 I was going to work on the front end of the project. Some tasks include making a JSON parser which would interpret the data received from NEWSapi, displaying NEWSapi data to a single country to start proof of concept, and begin setting up the framework for receiving data from our S3 bucket. 
 
-
+### Nicholas Sheehan
+I intended to help develop the front end of the project. The main task was to develop the JSON parser with Omar. The JSON parser would process the data from NEWSapi and display it onto a country.
 
 
 ## Progress Reflection
@@ -32,6 +33,9 @@ I was able to get most of my tasks completed, all except for the API Gateway, an
 ### Omar Tiba
 I was able to build the JSON parser, but ran into issues with MongoDB that prevented me from properly storing new data from the JSON file(more info in Problems Encountered). With the help of Aaron and Stephen we eventual were able to display some article data to the website and have it redirect to the article in question when clicked on.   
 
+### Nicholas Sheehan
+I was able to help build the JSON parser and the article cards used to display the article data. However, issues with MongoDB delayed further development.
+
 ## Problems Encountered
 
 ### Aaron Bager
@@ -45,7 +49,8 @@ Essentially, the previous group left duplicates of their Database present in Mon
 ### Omar Tiba
 While Stephen was working on migrating over to DynamoDB, I decided to continue using the current MongoDB to store article data and create a proof of concept for how we would pull from a database and print it to the website. However, it turns out the last group had multiple nonworking databases which were exact copies of the working database. The real database we were supposed to be using and editing to receive data was hidden below in a tab called "map" which we assumed to be sample data, since the 4 fake databases were in a tab called "data". This caused us to waste many hours of our time trying to figure out why our new data was not being stored/printed. 
 
-
+### Nicholas Sheehan
+As stated by the previous developers, duplicate databases left from the previous group prevented article data from getting to the right location, our team had to spend a very large portion of our time fixing this bug and getting the information to display properly.
 
 
 ## Projected Progress
@@ -60,7 +65,8 @@ To fix the setbacks that occurred in the previous sprint, I have already begun d
 ### Omar Tiba
 The next step I see for the frontend is waiting for the transition from mongoDB to DynamoDB. Then we can start pulling more article data and move away from proof of concept. In the meantime I can work on getting the visuals for the article component on the website looking a lot nicer and presentable.  
 
-
+### Nicholas Sheehan
+I will continue to help develop the frontend of the project. Working on visual aspects of the project and displaying more article data to the map.
 
 
 ## Update of Burndown chart
