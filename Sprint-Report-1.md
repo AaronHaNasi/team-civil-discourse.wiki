@@ -57,6 +57,7 @@ The next step I see for the frontend is waiting for the transition from mongoDB 
 
 ## Update of Burndown chart
 
+Due to the MongoDB setbacks, we are slightly behind schedule, however not drastically. The setbacks produced by the MongoDB blockers did allow some of our members to pull in work originally allocated for future sprints. Becoming more familiar and habitually used to interacting with ZenHub, will also aid in a more finely tuned Burndown chart (as opposed to this current chart whose only jump occured on the final day of the sprint)
 ![Sprint 1 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/Burndown%20Chart.PNG)
 
 
