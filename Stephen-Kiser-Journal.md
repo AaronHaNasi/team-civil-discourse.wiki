@@ -93,6 +93,7 @@ Previous team left **A LOT** of bloat, all over the project.
 * Previous team had multiple files and functions that were dead code and unused (red herrings)
 
 Cleaned up dead code from previous team.
+
 Created documentation for all the previous teams code. 
 
 ## Week 5 Total - 18 Hours 
