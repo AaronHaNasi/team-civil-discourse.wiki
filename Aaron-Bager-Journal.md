@@ -114,4 +114,18 @@ Got backend script working in AWS lambda
 
 Met with group 
 
-## Total 50.0 Hours 
+## 02/22/21 (2.5 Hours)
+
+Pushed everything to master branch to close out sprint 1
+
+Deployed changes to Heroku app; debugged some issues there
+
+Helped fill out the Sprint Report 1
+
+Team Evals
+
+Met shortly with professor about security issues we ran into
+
+Populated zenhub with tasks for current sprint and future sprint  
+
+## Total 52.5 Hours 
