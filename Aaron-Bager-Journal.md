@@ -106,4 +106,10 @@ Worked on spinning up website locally
 
 Assisted Omar and Nick with spinning app up
 
-## Total 43.0 Hours 
+## 02/21/21 (7 Hours) 
+
+Worked on front end
+
+Met with group 
+
+## Total 50.0 Hours 
