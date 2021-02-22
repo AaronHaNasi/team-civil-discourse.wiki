@@ -2,6 +2,9 @@
 
 Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan 
 
+
+
+
 ## Intended Progress
 
 ### Aaron Bager
@@ -11,6 +14,10 @@ I intended to get all of the AWS services set up (S3, DynamoDB, Lambda, API Gate
 
 ### Omar Tiba
 For sprint 1 I was going to work on the front end of the project. Some tasks include making a JSON parser which would interpret the data received from NEWSapi, displaying NEWSapi data to a single country to start proof of concept, and begin setting up the framework for receiving data from our S3 bucket. 
+
+
+
+
 ## Progress Reflection
 
 ### Aaron Bager
@@ -31,6 +38,10 @@ Essentially, the previous group left duplicates of their Database present in Mon
 
 ### Omar Tiba
 While Stephen was working on migrating over to DynamoDB, I decided to continue using the current MongoDB to store article data and create a proof of concept for how we would pull from a database and print it to the website. However, it turns out the last group had multiple nonworking databases which were exact copies of the working database. The real database we were supposed to be using and editing to receive data was hidden below in a tab called "map" which we assumed to be sample data, since the 4 fake databases were in a tab called "data". This caused us to waste many hours of our time trying to figure out why our new data was not being stored/printed. 
+
+
+
+
 ## Projected Progress
 
 ### Aaron Bager
@@ -39,8 +50,20 @@ While Stephen was working on migrating over to DynamoDB, I decided to continue u
 
 ### Omar Tiba
 
+
+
+
+
 ## Update of Burndown chart
 
+
+
+
+
 ## Teamwork Reflections 
+
+
+
+
 
 ## Conclusion   
