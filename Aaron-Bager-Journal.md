@@ -132,5 +132,14 @@ Populated zenhub with tasks for current sprint and future sprint
 
 Met with client 
 
+## 02/25/21 (2.25 Hours)
 
-## Total 53.0 Hours 
+Fact checking information provided by client 
+
+Checking if various information can be pulled in by regex
+
+Reaching out to IT and other people working at GVSu about domain name
+
+Population API pull with python script 
+
+## Total 55.25 Hours 
