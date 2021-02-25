@@ -128,4 +128,9 @@ Met shortly with professor about security issues we ran into
 
 Populated zenhub with tasks for current sprint and future sprint  
 
-## Total 52.5 Hours 
+## 02/24/21/ (0.5 Hours)
+
+Met with client 
+
+
+## Total 53.0 Hours 
