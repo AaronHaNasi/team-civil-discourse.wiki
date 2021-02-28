@@ -101,3 +101,13 @@ Created documentation for all the previous teams code.
 ***
 ***
 ***
+
+
+## 02/26/21 (4 Hours) 
+Worked on migrating data from MongoDB to DynamoDB
+
+## 02/28/21 (4 Hours)
+Finished Migrating data from MongoDB to DynamoDB
+Worked on integrating AWS SDK into Map App
+
+## Week 6 Total - 8 Hours 
