@@ -142,4 +142,8 @@ Reaching out to IT and other people working at GVSu about domain name
 
 Population API pull with python script 
 
-## Total 55.25 Hours 
+## 02/28/21 (2 Hours)
+
+Worked with Stephen on AWS integration into the front end 
+
+## Total 57.25 Hours 
