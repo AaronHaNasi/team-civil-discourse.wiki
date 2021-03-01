@@ -111,3 +111,14 @@ Finished Migrating data from MongoDB to DynamoDB
 Worked on integrating AWS SDK into Map App
 
 ## Week 6 Total - 8 Hours 
+
+
+***
+***
+***
+
+
+## 03/01/21 (2 Hours) 
+Worked on setting up API Gateway, updating NPM
+
+## Week 7 Total - 2 Hours 
