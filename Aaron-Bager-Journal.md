@@ -156,8 +156,12 @@ Worked on accessibility audit
 
 Worked on resolving accessibility issues
 
-## 03/02/21 (1.75 Hours)
+## 03/02/21 (5.75 Hours)
 
 Worked on population automation; temporarily putting them into mongodb 
 
-## Total 63.50 Hours 
+Completed inputting population into mongodb
+
+Prepared presentation for Padnos Board Meeting
+
+## Total 67.50 Hours 
