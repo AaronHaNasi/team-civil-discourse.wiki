@@ -118,7 +118,10 @@ Worked on integrating AWS SDK into Map App
 ***
 
 
-## 03/01/21 (2 Hours) 
+## 03/01/21 (6 Hours) 
 Worked on setting up API Gateway, updating NPM
+Added IAM Permissions to teams access to the API Gateway service
+Finished migrating all Country Data from MongoDB into DynamoDB (TODO - Convert app to read from Dynamo using API Gateway)
+Worked on the app's ability to utilize the API Gateway
 
-## Week 7 Total - 2 Hours 
+## Week 7 Total - 6 Hours 
