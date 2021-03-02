@@ -148,4 +148,16 @@ Worked with Stephen on AWS integration into the front end
 
 Finished Fact Checking 
 
-## Total 59.75 Hours 
+## 03/01/21 (2 Hours)
+
+Met with Stephen about AWS
+
+Worked on accessibility audit
+
+Worked on resolving accessibility issues
+
+## 03/02/21 (1.75 Hours)
+
+Worked on population automation; temporarily putting them into mongodb 
+
+## Total 63.50 Hours 
