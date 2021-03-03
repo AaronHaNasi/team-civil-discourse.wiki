@@ -124,4 +124,11 @@ Added IAM Permissions to teams access to the API Gateway service
 Finished migrating all Country Data from MongoDB into DynamoDB (TODO - Convert app to read from Dynamo using API Gateway)
 Worked on the app's ability to utilize the API Gateway
 
+
+## 03/02/21 (2.5 Hours) 
+On call with Josh from previous team. Shaved down unused and dead code. Project is 75% lighter.
+
+## 03/03/21 (2 Hours) 
+Call with sponsor. Worked on Footer.
+
 ## Week 7 Total - 6 Hours 
