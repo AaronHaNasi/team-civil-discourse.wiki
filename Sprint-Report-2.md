@@ -51,7 +51,7 @@ Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan
 
 ## Update of Burndown chart
 
-![Sprint 1 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/Burndown%20Chart.PNG)
+![Sprint 2 - Burndown Chart]()
 
 
 
