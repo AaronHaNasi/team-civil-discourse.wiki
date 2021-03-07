@@ -164,4 +164,12 @@ Completed inputting population into mongodb
 
 Prepared presentation for Padnos Board Meeting
 
-## Total 67.50 Hours 
+## 03/06/21 (9 Hours) 
+
+Worked on AWS lambda function to return individual country responses
+
+Worked on Integrating Lambda functions with Stephen on discord call
+
+Reviewed Omars article card changes
+
+## Total 76.50 Hours 
