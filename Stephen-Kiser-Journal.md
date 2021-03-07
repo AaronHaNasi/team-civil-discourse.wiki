@@ -131,4 +131,7 @@ On call with Josh from previous team. Shaved down unused and dead code. Project 
 ## 03/03/21 (2 Hours) 
 Call with sponsor. Worked on Footer.
 
-## Week 7 Total - 6 Hours 
+## 03/06/21 (6.5 Hours) 
+Linking new AWS backend with Web app frontend
+
+## Week 7 Total - 17 Hours 
