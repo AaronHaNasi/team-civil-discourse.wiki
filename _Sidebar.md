@@ -3,7 +3,7 @@
 * [Feasability](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Feasability)
 * Sprint Reports
 	* [Sprint Report 1](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-1)
-       * [Sprint Report 2](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-2)
+      * [Sprint Report 2](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-2)
 
 # Journals 
 * [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Aaron-Bager-Journal)
