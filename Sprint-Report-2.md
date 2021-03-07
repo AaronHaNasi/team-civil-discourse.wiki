@@ -73,8 +73,8 @@ While we struggled on this sprint again getting the database changed on the fron
 
 ### Stephen Kiser
 
-Early in the sprint, the unused code proved to be very confusing. Meeting with a member from the previous team helped resolve this.
-When integrating the API Gateway, I flip-flopped if it was the best solution. Ultimately, after attempting to pivot and attempt an alternative method (native AWS SDK integration) I realized that the API Gateway was the optimal solution.
+* Early in the sprint, the unused code proved to be very confusing. Meeting with a member from the previous team helped resolve this.
+* When integrating the API Gateway, I flip-flopped if it was the best solution. Ultimately, after attempting to pivot and attempt an alternative method (native AWS SDK integration) I realized that the API Gateway was the optimal solution.
 
 ### Omar Tiba
 
@@ -91,6 +91,8 @@ different Material-UI components.
 While I have hit slight delays, none of them are major. In fact, while this is a project to be developed throughout the semester, the app itself is being launched the end of March. I do not anticipate any issues with that launch, as the app is mostly functional and we have completed a lot of what we set out to do. 
 
 ### Stephen Kiser
+
+* I want to continue the AWS implementation and move to serverless, removing all dependencies upon MongoDB (there is currently still 1 feature that relies upon it)
 
 ### Omar Tiba
 
