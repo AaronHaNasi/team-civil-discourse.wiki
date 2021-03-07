@@ -81,8 +81,8 @@ While we struggled on this sprint again getting the database changed on the fron
 
 ### Omar Tiba
 
-The main problems encountered envolved formatting the articles to look nice as well learn the different properties for
-different Material-UI components.
+The main problems encountered involved formatting the articles to look nice as well learn the different properties for
+different Material-UI components. Other than that there were no major problems.
 
 ### Nicholas Sheehan
 
