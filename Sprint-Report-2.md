@@ -34,6 +34,7 @@ checked whether a country signed the millennium declaration and the country cens
 
 ### Nicholas Sheehan
 
+For this sprint I intended to review and fact-check the data being used in our project with the other members of the team. I intended to specifically fact-check the poverty rate and the percent of population with internet access.
 
 ## Progress Reflection
 
@@ -62,6 +63,8 @@ to view how the visuals would look the images were hardcoded.
 
 ### Nicholas Sheehan
 
+I was able to review and fact-check all of my assigned data points for this sprint. All of the data that is displayed in our project is now confirmed true.
+
 ## Problems Encountered
 
 ### Aaron Bager
@@ -83,6 +86,7 @@ different Material-UI components.
 
 ### Nicholas Sheehan
 
+There were no major problems during my development this sprint as most of my tasks came from fact-checking rather than editing the project.
 
 ## Projected Progress
 
@@ -100,6 +104,8 @@ The next step for the frontend will be to address the color of the map to meet o
 as any other UI/UX requirements. Material-UI has links and recommendations for how to meet these standards.
 
 ### Nicholas Sheehan
+
+
 
 ## Update of Burndown chart
 
