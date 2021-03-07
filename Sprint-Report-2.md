@@ -21,6 +21,11 @@ I was also to perform a WCAG audit.
 
 ### Stephen Kiser
 
+* Fix the security flaws discovered during Sprint 1
+* Clean up as much unused code as possible to make the package more lightweight.
+* I wanted to finish the creation/integration of API Gateway so that our Lambda functions could be utilized.
+* Finish migration of MongoDB to DynamoDB data
+
 ### Omar Tiba
 
 For sprint 2 my intended progress was to make some new visuals for how links to articles are displayed, while
@@ -42,6 +47,12 @@ The audit went well, and the only major issues were having some better labeling 
 
 ### Stephen Kiser
 
+* Removed Admin Portal that presented unwanted security flaws
+* Met with a member of the previous team to identify and remove unused code/bloat
+* Finished implementation of the API Gateway so that our Lambda functions can now operate (this is a big one)
+* Migrated all of our data from MongoDB into DynamoDB
+* Professor Kelly-Lowenstein delegated some work mid-sprint for us to fact check the data being put into the database, as well as guarantee it was up to date
+
 ### Omar Tiba
 
 I was successfully able to create new visuals for the article links on the website using Material-UI, which is 
@@ -61,6 +72,9 @@ While we struggled on this sprint again getting the database changed on the fron
 
 
 ### Stephen Kiser
+
+Early in the sprint, the unused code proved to be very confusing. Meeting with a member from the previous team helped resolve this.
+When integrating the API Gateway, I flip-flopped if it was the best solution. Ultimately, after attempting to pivot and attempt an alternative method (native AWS SDK integration) I realized that the API Gateway was the optimal solution.
 
 ### Omar Tiba
 
