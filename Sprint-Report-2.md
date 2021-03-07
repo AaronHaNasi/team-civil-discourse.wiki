@@ -23,6 +23,10 @@ I was also to perform a WCAG audit.
 
 ### Omar Tiba
 
+For sprint 2 my intended progress was to make some new visuals for how links to articles are displayed, while
+I wait for the backend connection to AWS to be finished. and help fact check country data. Specifically I fact 
+checked whether a country signed the millennium declaration and the country censorship rating and ranking.
+
 ### Nicholas Sheehan
 
 
@@ -40,6 +44,11 @@ The audit went well, and the only major issues were having some better labeling 
 
 ### Omar Tiba
 
+I was successfully able to create new visuals for the article links on the website using Material-UI, which is 
+an api for react components. Currently each country has the same images for their articles as they are hard coded. 
+The reason for this is because the transfer to AWS isn't fully complete. MongoDB also doesn't store article image URL's so 
+to view how the visuals would look the images were hardcoded. 
+
 ### Nicholas Sheehan
 
 ## Problems Encountered
@@ -55,6 +64,9 @@ While we struggled on this sprint again getting the database changed on the fron
 
 ### Omar Tiba
 
+The main problems encountered envolved formatting the articles to look nice as well learn the different properties for
+different Material-UI components.
+
 ### Nicholas Sheehan
 
 
@@ -67,6 +79,9 @@ While I have hit slight delays, none of them are major. In fact, while this is a
 ### Stephen Kiser
 
 ### Omar Tiba
+
+The next step for the frontend will be to address the color of the map to meet our color blindness standards, as well 
+as any other UI/UX requirements. Material-UI has links and recommendations for how to meet these standards.
 
 ### Nicholas Sheehan
 
