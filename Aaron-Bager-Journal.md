@@ -172,4 +172,8 @@ Worked on Integrating Lambda functions with Stephen on discord call
 
 Reviewed Omars article card changes
 
-## Total 76.50 Hours 
+## 03/07/21 (2 Hours) 
+
+Continued work on Integrating AWS into app in place of mongodb 
+
+## Total 78.50 Hours 
