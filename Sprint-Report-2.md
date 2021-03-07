@@ -1,5 +1,3 @@
-# Sprint Report 1
-
 Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan 
 
 
