@@ -109,12 +109,15 @@ as any other UI/UX requirements. Material-UI has links and recommendations for h
 
 ## Update of Burndown chart
 
-![Sprint 2 - Burndown Chart]()
+![Sprint 2 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/wiki-assets/burndown2.png)
 
 
 
 ## Teamwork Reflections 
 
+This sprint, we were more proactive which led to positive results. We also met more, and agreed to meet with our sponsor more. We also met to work on our presentation rather than meeting just to go over our completed presentation and to practice. Overall, our teamwork is far better this sprint than it was the previous sprint, and we think this will be a continued positive impact through the rest of the semester and the project. 
 
 
 ## Conclusion   
+
+While a couple of snags were hit, we are on for the most part on track. The app is set to be unveiled March 25th, and we are certainly on track to get everything the sponsor asked for by that date. There is also plenty of work to be done after the unveiling, as well as ideas for additional features for stretch goals.  
