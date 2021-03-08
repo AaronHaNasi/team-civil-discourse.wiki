@@ -172,8 +172,15 @@ Worked on Integrating Lambda functions with Stephen on discord call
 
 Reviewed Omars article card changes
 
-## 03/07/21 (2 Hours) 
+## 03/07/21 (6 Hours) 
 
 Continued work on Integrating AWS into app in place of mongodb 
 
-## Total 78.50 Hours 
+Team meeting
+
+Finished sprint:
+	* Sprint report
+	* Sprint presentation
+	* Prepared for 3rd sprint by filling zenhub, and assigning tasks
+	
+## Total 82.50 Hours 
