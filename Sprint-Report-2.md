@@ -120,4 +120,4 @@ This sprint, we were more proactive which led to positive results. We also met m
 
 ## Conclusion   
 
-While a couple of snags were hit, we are on for the most part on track. The app is set to be unveiled March 25th, and we are certainly on track to get everything the sponsor asked for by that date. There is also plenty of work to be done after the unveiling, as well as ideas for additional features for stretch goals.  
+While a couple of snags were hit, we are on for the most part on track. The app is set to be unveiled March 25th, and we are certainly on track to get everything the sponsor asked for by that date. There is also plenty of work to be done after the unveiling, as well as ideas for additional features for stretch goals. An area we could improve on in this next sprint is moving things to the done pipeline in Zenhub rather than doing that all at the end. 
