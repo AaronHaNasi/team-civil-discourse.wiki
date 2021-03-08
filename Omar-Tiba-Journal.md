@@ -63,5 +63,28 @@ Met with Stephen later in the day to help me understand the code a little better
 Trying to continue storing and print new data from the mongoDB. Doing research into potential fixes.
 
 ## 2/21/2021 (8 hours)
-Met with the whole group to flush out the issues with displaying our article data from the mongoDB. Turns out there were multiple databases and we were updating the wrong one. After successfully displaying some article information, we updated ArticleCard to have the title link to the actual article.   
-## Total 36.00 hours
+Met with the whole group to flush out the issues with displaying our article data from the mongoDB. Turns out there were multiple databases and we were updating the wrong one. After successfully displaying some article information, we updated ArticleCard to have the title link to the actual article.  
+
+## 2/23/2021 (1.5 hours)
+Started work on creating new visuals for the articles. Looking into the material-UI API which is what the last team used on their info page for each country. Material-UI is an API for react components to make faster and easier web development. Currently using Grids and Paper components but might switch to a new one.
+
+## 2/25/2021 (2 hours)
+More work on visuals for the articles. Decided to switch our articles onto Card components due to how customizable they are. Managed to display one article with the new visuals, which was able to include an image. Before when using the Grid components we weren't able to show images for the articles. 
+
+Changes were made in ArticleCard.js and in Country.js   
+
+## 2/26/2021 (2 hours) 
+Turned the new Card component into a link so that it could redirect to the real article. This was done using the Link component in material-UI due to the same reason as the Card component. It' a lot more customizable. Displayed more articles for a single country. 
+
+## 2/27/2021 (3 hours)
+Met with the group just to touch base and show my current work. As they continued to work on the backend, I worked some more on customizing the Card component a little more and looking into WCAG standards that material-UI provides. 
+
+Started looking into mui-treasury, which is a community that shares examples using material-UI for inspiration.
+
+Installed @mui-treasury/styles onto my git branch to begin working with it, but started running into a problem with hooks. Will look into.
+
+## 2/28/2021 (2 hours)
+Met with the group to begin working on the presentation. 
+
+## Total 46.50 hours
+
