@@ -155,3 +155,11 @@ Had meeting with sponsor, went over desired changes, looked into accommodating a
 Had meeting with Nick going over needs for data discrepancy checking (figuring out which countries should we have data for, but aren't displaying)
 
 ## Week 8 Total - 6.5 Hours 
+
+
+***
+***
+***
+
+
+## Overall Total - 72
