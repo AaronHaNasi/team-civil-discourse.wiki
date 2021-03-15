@@ -33,4 +33,9 @@ Meeting with Omar and Stephen to discuss the current structure of the app
 2/21/21 (6.5 Hours)
 Team meeting To fix bugs and implement the remaining features for sprint one, I had to leave the meeting early to work on other assignments
 
+3/13/21 (2 hours)
+Identifying and documenting missing and incorrect information in the AWS database
+
+3/14/21 (2.5 hours)
+Worked on implementing colorblind alternatives and UI changes with Omar
 22 Hours total
