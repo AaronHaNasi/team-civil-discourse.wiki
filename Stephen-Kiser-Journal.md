@@ -162,4 +162,4 @@ Had meeting with Nick going over needs for data discrepancy checking (figuring o
 ***
 
 
-## Overall Total - 72
+## Overall Total - 72 Hours
