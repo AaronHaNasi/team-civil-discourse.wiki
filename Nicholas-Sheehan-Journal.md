@@ -38,4 +38,5 @@ Identifying and documenting missing and incorrect information in the AWS databas
 
 3/14/21 (2.5 hours)
 Worked on implementing colorblind alternatives and UI changes with Omar
-22 Hours total
+
+26.5 Hours total
