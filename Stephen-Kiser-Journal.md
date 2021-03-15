@@ -134,4 +134,24 @@ Call with sponsor. Worked on Footer.
 ## 03/06/21 (6.5 Hours) 
 Linking new AWS backend with Web app frontend
 
-## Week 7 Total - 17 Hours 
+## 03/07/21 (2 Hours) 
+Worked on sprint report presentation, created tasks for coming sprint
+
+## Week 7 Total - 19 Hours  
+
+
+***
+***
+***
+
+
+## 03/08/21 (3 Hours) 
+Worked on sprint report presentation. Gave sprint presentation.
+
+## 03/10/21 (2.5 Hours)
+Had meeting with sponsor, went over desired changes, looked into accommodating aliases (different names) for countries
+
+## 03/12/21 (1 Hour)
+Had meeting with Nick going over needs for data discrepancy checking (figuring out which countries should we have data for, but aren't displaying)
+
+## Week 8 Total - 6.5 Hours 
