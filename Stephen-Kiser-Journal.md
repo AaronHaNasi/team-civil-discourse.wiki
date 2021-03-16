@@ -154,7 +154,18 @@ Had meeting with sponsor, went over desired changes, looked into accommodating a
 ## 03/12/21 (1 Hour)
 Had meeting with Nick going over needs for data discrepancy checking (figuring out which countries should we have data for, but aren't displaying)
 
-## Week 8 Total - 6.5 Hours 
+## Week 8 Total - 6.5 Hours  
+
+
+***
+***
+***
+
+
+## 03/15/21 (3 Hours) 
+Updated Dynamo table and app to work in tandem and support Country Aliases (like old or alternative names. ie - Swaziland has renamed themselves to Eswatini)
+
+## Week 9 Total - 3 Hours 
 
 
 ***
