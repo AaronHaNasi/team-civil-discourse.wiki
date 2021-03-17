@@ -1,23 +1,18 @@
 # Aaron Bager Journal 
 
-## 01/16/21 (1.5 Hours) 
-Started development journal.
-Watched videos, read syllabus, schedule, and course info document.
+## 01/16/21 (1.5 Hours) Started development journal.  Watched videos, read
+syllabus, schedule, and course info document.
 
-## 01/18/21 (1 Hours)
-Researched into web scraping for article script. 
+## 01/18/21 (1 Hours) Researched into web scraping for article script. 
 
-## 01/20/21 (0.5 Hours)
-Met with client and team for the first time. 
+## 01/20/21 (0.5 Hours) Met with client and team for the first time. 
 
-## 01/22/21 (1.25 Hours)
-Filled out Photo Release Form
-Zoom meeting with team 
+## 01/22/21 (1.25 Hours) Filled out Photo Release Form Zoom meeting with team 
 
 ## 01/27/21 ( 1 Hours )
 
-Reached out to client and previous team for additional info.
-Started work on prospectus
+Reached out to client and previous team for additional info.  Started work on
+prospectus
 
 ## 01/31/21 ( 0.25 Hours)
 
@@ -25,16 +20,16 @@ More work on prospectus
 
 ## 02/01/21 ( 0.75 Hours )
  
-Finalizing prospectus 
-Organizing wiki 
+Finalizing prospectus Organizing wiki 
 
-## 02/03/21 ( 0.5 Hours )
-Prospectus Meeting
+## 02/03/21 ( 0.5 Hours ) Prospectus Meeting
 
-## 02/04/21 ( 4 Hours )
-Looking into APIs for news article gathering; bing news search, newsapi, usearch, media stack, possibly using a single source for articles. 
+## 02/04/21 ( 4 Hours ) Looking into APIs for news article gathering; bing news
+search, newsapi, usearch, media stack, possibly using a single source for
+articles. 
 
-looking into WCAG 2.0, and Grand Valley State University Policies on website accessibility
+looking into WCAG 2.0, and Grand Valley State University Policies on website
+accessibility
 
 looking into population APIs; settled on census.gov, got API key 
 
@@ -52,15 +47,18 @@ Emailed previous team to check on access of resources.
 
 Looking into news article back ends 
 
-Experimented with census.gov api, managed to write small script for proof of concept 
+Experimented with census.gov api, managed to write small script for proof of
+concept 
 
 ## 02/06/21 (3.5 Hours) 
 
-Researched into pulling requests from New York Times, discovered New York Times Article Search API
+Researched into pulling requests from New York Times, discovered New York Times
+Article Search API
 
 Worked with Josh to get into Heroku app 
 
-Talked with group over article scraping: going to try to use newsapi and try to cache articles instead of making constant calls 
+Talked with group over article scraping: going to try to use newsapi and try to
+cache articles instead of making constant calls 
 
 ## 02/07/21 (4 Hours)
 
@@ -92,7 +90,9 @@ Added more to Python script
 
 ## 02/13/21 (2 Hours)
 
-Messing with Queries on newsAPI: It doesn't seem to like domains being specified. Going to try and see if specifying them in a different field will give better results. 
+Messing with Queries on newsAPI: It doesn't seem to like domains being
+specified. Going to try and see if specifying them in a different field will
+give better results. 
 
 ## 02/16/21 (2 Hours)
 
@@ -108,7 +108,8 @@ Assisted Omar and Nick with spinning app up
 
 ## 02/21/21 (7 Hours) 
 
-Worked on front end - got initial article display through a workaround to be fixed on migration to DynamoDB, mongodb was causing us a lot of issues. 
+Worked on front end - got initial article display through a workaround to be
+fixed on migration to DynamoDB, mongodb was causing us a lot of issues. 
 
 Got backend script working in AWS lambda
 
@@ -182,5 +183,11 @@ Finished sprint:
 	* Sprint report
 	* Sprint presentation
 	* Prepared for 3rd sprint by filling zenhub, and assigning tasks
+
+## 03/16/21 (6 Hours)
+
+Finished AWS integration. Helped Omar and Nick with their changes
+
+Met with Stephen to work on lambda functions. 
 	
 ## Total 82.50 Hours 
