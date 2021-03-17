@@ -190,4 +190,4 @@ Finished AWS integration. Helped Omar and Nick with their changes
 
 Met with Stephen to work on lambda functions. 
 	
-## Total 82.50 Hours 
+## Total 88.50 Hours 
