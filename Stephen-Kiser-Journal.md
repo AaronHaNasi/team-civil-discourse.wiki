@@ -165,7 +165,10 @@ Had meeting with Nick going over needs for data discrepancy checking (figuring o
 ## 03/15/21 (3 Hours) 
 Updated Dynamo table and app to work in tandem and support Country Aliases (like old or alternative names. ie - Swaziland has renamed themselves to Eswatini)
 
-## Week 9 Total - 3 Hours 
+## 03/16/21 (10 Hours) 
+On call with team, hopped between everyone to help with a variety of issues. Ended up working through the night myself trying to fix errors that arose from different merges conflicting and breaking NPM. Additionally trying to get the ColorScheme updates to show on the base map itself.
+
+## Week 9 Total - 13 Hours 
 
 
 ***
@@ -173,4 +176,4 @@ Updated Dynamo table and app to work in tandem and support Country Aliases (like
 ***
 
 
-## Overall Total - 75 Hours
+## Overall Total - 85 Hours
