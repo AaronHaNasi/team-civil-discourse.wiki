@@ -189,5 +189,9 @@ Finished sprint:
 Finished AWS integration. Helped Omar and Nick with their changes
 
 Met with Stephen to work on lambda functions. 
+
+## 03/17/21 (0.5 Hours) 
+
+Sponsor meeting 
 	
-## Total 88.50 Hours 
+## Total 89.0 Hours 
