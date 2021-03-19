@@ -168,7 +168,11 @@ Updated Dynamo table and app to work in tandem and support Country Aliases (like
 ## 03/16/21 (10 Hours) 
 On call with team, hopped between everyone to help with a variety of issues. Ended up working through the night myself trying to fix errors that arose from different merges conflicting and breaking NPM. Additionally trying to get the ColorScheme updates to show on the base map itself.
 
-## Week 9 Total - 13 Hours 
+## 03/18/21 (6 Hours) 
+Got ColorScheme working (also added Tritan colors and Greyscale colors), finished AWS integration (still need to do News Articles). Merged all the latest changes into test.
+
+
+## Week 9 Total - 19 Hours 
 
 
 ***
@@ -176,4 +180,4 @@ On call with team, hopped between everyone to help with a variety of issues. End
 ***
 
 
-## Overall Total - 85 Hours
+## Overall Total - 91 Hours
