@@ -193,5 +193,9 @@ Met with Stephen to work on lambda functions.
 ## 03/17/21 (0.5 Hours) 
 
 Sponsor meeting 
-	
-## Total 89.0 Hours 
+
+## 03/25/2021 (5 Hours) 
+
+Meeting with Stephen, worked on Color map and AWS integration
+
+## Total 94.0 Hours 
