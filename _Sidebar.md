@@ -4,6 +4,7 @@
 * Sprint Reports
 	* [Sprint Report 1](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-1)
 	* [Sprint Report 2](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-2)
+	* [Sprint Report 3](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-3)
 * Sprint Presentations
 	* [Sprint 2 Presentation](https://docs.google.com/presentation/d/1BSLnPYM6UnNj2gwANxw96e-HqbeZx97O-TML2I7bE1o/edit?usp=sharing)
 
