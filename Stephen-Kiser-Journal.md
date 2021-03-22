@@ -165,14 +165,16 @@ Had meeting with Nick going over needs for data discrepancy checking (figuring o
 ## 03/15/21 (3 Hours) 
 Updated Dynamo table and app to work in tandem and support Country Aliases (like old or alternative names. ie - Swaziland has renamed themselves to Eswatini)
 
-## 03/16/21 (10 Hours) 
+## 03/16/21 (11 Hours) 
 On call with team, hopped between everyone to help with a variety of issues. Ended up working through the night myself trying to fix errors that arose from different merges conflicting and breaking NPM. Additionally trying to get the ColorScheme updates to show on the base map itself.
 
 ## 03/18/21 (6 Hours) 
 Got ColorScheme working (also added Tritan colors and Greyscale colors), finished AWS integration (still need to do News Articles). Merged all the latest changes into test.
 
+## 03/21/21 (3 Hours) 
+Updated Dynamo with latest data provided by Professor Kelly-Lowenstein. Added Sources to AboutUs page. Fixed formatting on AboutUs page.
 
-## Week 9 Total - 19 Hours 
+## Week 9 Total - 23 Hours 
 
 
 ***
@@ -180,4 +182,4 @@ Got ColorScheme working (also added Tritan colors and Greyscale colors), finishe
 ***
 
 
-## Overall Total - 91 Hours
+## Overall Total - 95 Hours
