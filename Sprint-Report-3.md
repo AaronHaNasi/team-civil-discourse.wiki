@@ -16,7 +16,7 @@ On this sprint, my main focus was on helping Aaron complete the AWS integration,
 For this sprint, my focus was to work with Nick to create different color themes for the map and the legend. 
 
 ### Nicholas Sheehan
-
+For this sprint I intended to update the information and layout of the about us page and implement the alternative color themes with Omar. I also intended to audit the map data for each country that was not displaying on the map.
 
 ## Progress Reflection
 
@@ -38,6 +38,12 @@ Towards the end of the Sprint, I was finally able to meet with the individual (A
 We were able to get it so the legend would update to different color schemes when a menu item was selected. With the help of Stephen we were also able to get it so that the theme selected would also change the map. In total, three new schemes were added to the legend. One theme for deutran colorblindness, tritan colorblindness, and a grayscale. 
 
 ### Nicholas Sheehan
+Me and Omar we’re able to update the map legend with different color schemes, we encountered some problems and we were delayed on getting the countries on the map to change as well, Stephen was able to help finish updating the colors to the map.
+
+I was also able to audit and record data that was preventing countries from displaying on the map.
+
+I updated the about us page and added a footer to the map that displays the sources used for the map.
+
 
 
 ## Problems Encountered
@@ -55,6 +61,7 @@ Mid-sprint some code got merged into test that had remnants of either a much ear
 The main problem encountered this sprint for me was having a new color scheme transfer over onto the GeoJSON map when selected from the legend. At first I thought we could use global variables since changing colors on the map wouldn't pose much security risk, but we learned that wouldn't work due to the way our version of GeoJSON works. Stephen was able to help with this problem and got it to work in the end.
 
 ### Nicholas Sheehan
+Having the map change color after changing the legend was the biggest problem this sprint, with the help of Stephen we were able to finish before the end of the sprint.
 
 ## Projected Progress
 
@@ -72,7 +79,7 @@ This coming sprint for me will be solely spent on migrating our AWS infrastructu
 This upcoming sprint, I will likely start doing some documentation work in the component files. 
 
 ### Nicholas Sheehan
-
+For this next sprint I intend to add more accessibility options and bug fixes.
 
 
 ## Update of Burndown chart
