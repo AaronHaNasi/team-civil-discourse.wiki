@@ -69,7 +69,7 @@ I also will need to look into a replacement for Census.gov as we discovered that
 
 ## Update of Burndown chart
 
-![Sprint 2 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/wiki-assets/burndown2.png)
+![Sprint 3 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/wiki-assets/burndown3.png)
 
 
 
