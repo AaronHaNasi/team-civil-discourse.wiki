@@ -194,8 +194,24 @@ Met with Stephen to work on lambda functions.
 
 Sponsor meeting 
 
-## 03/25/2021 (5 Hours) 
+## 03/18/2021 (5 Hours) 
 
 Meeting with Stephen, worked on Color map and AWS integration
 
-## Total 94.0 Hours 
+## 03/20/2021 (4 Hours)
+
+Completed AWS integration
+
+## 03/21/2021 (3 Hours)
+
+Got population API pull into AWS lambda 
+
+Updated database entries
+
+Worked on sources/footer area
+
+Corrected millennium typos on country about pages and about us page
+
+added spot for 4th article 
+
+## Total 101.0 Hours 
