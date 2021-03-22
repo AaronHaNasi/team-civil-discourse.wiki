@@ -82,7 +82,7 @@ This upcoming sprint, I will likely start doing some documentation work in the c
 
 
 ## Teamwork Reflections 
-
+This sprint, we were a lot more productive and organized. Due to our new weekly meeting schedule with our sponsor we were able to get a good idea of what tasks we needed to accomplish before the launch date on March 25th. Early calls with the group at the start of the sprint also allowed us to quickly determine what issues we would run into. This allowed us to be more flexible in our timeline, and also allowed people to help where needed on certain tasks. This was a great benefit to us, as we don't feel like we're scrambling right now to quickly finish everything before the launch date. Our teamwork and communication continues to improve, and has been a positive impact on the project thus far. 
 
 
 ## Conclusion   
