@@ -10,7 +10,7 @@ On this sprint, I wanted to complete the AWS integration,
 and create a lambda function for automatic population updating. 
 
 ### Stephen Kiser
-
+On this sprint, my main focus was on helping Aaron complete the AWS integration, specifically having data be pulled in on a per-country basis, rather than altogether.
 
 ### Omar Tiba
 
