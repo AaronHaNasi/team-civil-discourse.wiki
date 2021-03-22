@@ -86,4 +86,4 @@ This sprint, we were a lot more productive and organized. Due to our new weekly 
 
 
 ## Conclusion   
-
+Overall, this past sprint (albeit some significant difficulties that arose) went better than past sprints, from an agile perspective. Tasks continually transitioned in ZenHub, along with an accurate configuration, provided us with a much more accurate and optimal burndown chart. Additionally, having deadlines mid-sprint forced us to communicate earlier in the sprint to discuss our blockers and what problems we were running into. Speaking in regards of the launch this coming Thursday, we have completed all primary features desired for the launch, allowing us to focus on minor tweaks as requested.
