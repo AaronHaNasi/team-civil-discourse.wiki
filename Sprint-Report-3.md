@@ -32,6 +32,8 @@ Nick audited the map and found countries that were not rendering Data, or whose 
 
 I picked up the Color Scheme feature to get the colors rendering on the map itself (reference Problems Encountered), and get the script abstracted out into it's own import/file.
 
+Towards the end of the Sprint, I was finally able to meet with the individual (Aubrey Dull) that will be in charge of the AWS account for Civil Discourse, and we were able to create that account and get the credentials to me.
+
 ### Omar Tiba
 
 
@@ -45,7 +47,9 @@ I picked up the Color Scheme feature to get the colors rendering on the map itse
 
 
 ### Stephen Kiser
+Rendering the Color Scheme onto the main map turned out to be a bear. Countless hours got dumped into this, but ultimately I figured it out. The problem laid in the fact that GEOJson is more like a technical standard, with numerous different implementations, and the implementation selected by the previous team (React-Leaflets) is one of the implementations with the fewest examples and sparsest API (when compared to just Leaflets, or just React). This implementation renders everything and performs all calculations directly onto the DOM, rather than by maintaining a reference to an object. This made it incredibly hard to alter the map at runtime.
 
+Mid-sprint some code got merged into test that had remnants of either a much earlier form of the project, or simply a broken form of the project, however this broke our testing branch and involved a number of hours spent overnight undoing the merge, as simply abandoning it and restarting would have lost a number of features who weren't put into their own branch or who's branch was deleted after merging.
 
 ### Omar Tiba
 
@@ -62,7 +66,7 @@ I want to focus on automating more of the country fields, and then figuring out 
 I also will need to look into a replacement for Census.gov as we discovered that their identical two country codes in the database, and will need to move over to the three digit country codes as unique keys. 
 
 ### Stephen Kiser
-
+This coming sprint for me will be solely spent on migrating our AWS infrastructure into the proper account (and out of mine). Additionally I would like to instantiate multiple environments, one for Development, QA, and Prod, this way development work can continue without impacting production (as it does currently).
 
 ### Omar Tiba
 
