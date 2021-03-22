@@ -50,6 +50,9 @@ I updated the about us page and added a footer to the map that displays the sour
 
 ### Aaron Bager
 
+I ran into an issue where I was trying to decide whether to do two seperate requests or one request to get all of a countries information. After discussing it with Stephen, we agreed that although it was more difficult on the javascript end, it would be more clear to future developers of the program what was happening if we did two seperate calls. 
+
+Stephen also pointed out that some countries share the same two character code, and that we will have to switch. After some thought, it was agreed that would be an issue for next sprint as we found this out around Friday-Saturday, which we did not think would give us enough time to pivot and correct this issue by adding three character codes. 
 
 
 ### Stephen Kiser
