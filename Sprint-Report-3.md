@@ -28,7 +28,7 @@ I also added a fourth spot for articles to be displayed, and got the articles to
 ### Stephen Kiser
 This sprint I ended up floating between team members picking up work where they were overwhelmed (reference Problems Encountered). 
 
-Nick got me a list of countries that were not rendering Data, or whose names were mismatched with our database, and I implemented a "CountryAliases" feature that allows for accommodating countries who may go by multiple names (ie - USA = United States = United States of America).
+Nick audited the map and found countries that were not rendering Data, or whose names were mismatched with our database, and I implemented a "CountryAliases" feature that allows for accommodating countries who may go by multiple names (ie - USA = United States = United States of America).
 
 I picked up the Color Scheme feature to get the colors rendering on the map itself (reference Problems Encountered), and get the script abstracted out into it's own import/file.
 
