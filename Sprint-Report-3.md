@@ -13,7 +13,7 @@ and create a lambda function for automatic population updating.
 On this sprint, my main focus was on helping Aaron complete the AWS integration, specifically having data be pulled in on a per-country basis, rather than altogether.
 
 ### Omar Tiba
-
+For this sprint, my focus was to work with Nick to create different color themes for the map and the legend. 
 
 ### Nicholas Sheehan
 
@@ -35,7 +35,7 @@ I picked up the Color Scheme feature to get the colors rendering on the map itse
 Towards the end of the Sprint, I was finally able to meet with the individual (Aubrey Dull) that will be in charge of the AWS account for Civil Discourse, and we were able to create that account and get the credentials to me.
 
 ### Omar Tiba
-
+We were able to get it so the legend would update to different color schemes when a menu item was selected. With the help of Stephen we were also able to get it so that the theme selected would also change the map. In total, three new schemes were added to the legend. One theme for deutran colorblindness, tritan colorblindness, and a grayscale. 
 
 ### Nicholas Sheehan
 
@@ -52,7 +52,7 @@ Rendering the Color Scheme onto the main map turned out to be a bear. Countless 
 Mid-sprint some code got merged into test that had remnants of either a much earlier form of the project, or simply a broken form of the project, however this broke our testing branch and involved a number of hours spent overnight undoing the merge, as simply abandoning it and restarting would have lost a number of features who weren't put into their own branch or who's branch was deleted after merging.
 
 ### Omar Tiba
-
+The main problem encountered this sprint for me was having a new color scheme transfer over onto the GeoJSON map when selected from the legend. At first I thought we could use global variables since changing colors on the map wouldn't pose much security risk, but we learned that wouldn't work due to the way our version of GeoJSON works. Stephen was able to help with this problem and got it to work in the end.
 
 ### Nicholas Sheehan
 
@@ -69,7 +69,7 @@ I also will need to look into a replacement for Census.gov as we discovered that
 This coming sprint for me will be solely spent on migrating our AWS infrastructure into the proper account (and out of mine). Additionally I would like to instantiate multiple environments, one for Development, QA, and Prod, this way development work can continue without impacting production (as it does currently).
 
 ### Omar Tiba
-
+This upcoming sprint, I will likely start doing some documentation work in the component files. 
 
 ### Nicholas Sheehan
 
