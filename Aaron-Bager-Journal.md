@@ -214,8 +214,26 @@ Corrected millennium typos on country about pages and about us page
 
 added spot for 4th article 
 
-## 03/22/2021 (0.75 Hours)
+## 03/22/2021 (1.25 Hours)
 
 Sprint Report
 
-## Total 101.75 Hours 
+Met with Sponsor 
+
+## 03/23/2021 (5 Hours)
+
+Made some last minute changes at request of sponsor
+
+Loaded tasks for next sprint after realizing we forgot 
+
+Played with article scraping, looked into alternative solution
+
+# 03/24/2021 (1 Hours)
+
+Made changes to article scraping. Stitched together nice array of articles for unveiling tomorrow 
+
+Met with sponsor
+
+Made small fixes to site for unveiling. 
+
+## Total 108.25 Hours 
