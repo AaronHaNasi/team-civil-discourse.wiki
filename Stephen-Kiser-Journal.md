@@ -171,10 +171,13 @@ On call with team, hopped between everyone to help with a variety of issues. End
 ## 03/18/21 (6 Hours) 
 Got ColorScheme working (also added Tritan colors and Greyscale colors), finished AWS integration (still need to do News Articles). Merged all the latest changes into test.
 
+## 03/19/21 (1 Hour)
+Call with Aubrey to create AWS account so that we can transfer all resources into a GVSU owned AWS Account
+
 ## 03/21/21 (3 Hours) 
 Updated Dynamo with latest data provided by Professor Kelly-Lowenstein. Added Sources to AboutUs page. Fixed formatting on AboutUs page.
 
-## Week 9 Total - 23 Hours 
+## Week 9 Total - 24 Hours 
 
 
 ***
@@ -182,4 +185,24 @@ Updated Dynamo with latest data provided by Professor Kelly-Lowenstein. Added So
 ***
 
 
-## Overall Total - 95 Hours
+## 03/22/21 (1 Hours) 
+Filled out Sprint report for previous sprint
+
+## 03/24/21 (2 Hours) 
+Met with sponsor to go over last minute tweaks and thoughts about site before presentation the next day
+
+## 03/25/21 (2.5 Hours) 
+Launch of Civil Discourse map event (Civil Discourse Symposium). Had to push live update for map to fix bug preventing ColorScheme from displaying.
+
+## 03/27/21 (2.5 Hours) 
+Worked on replicating all resources related to Civil Discourse Map (currently in my account) in the GVSU owned AWS Account.
+
+## Week 10 Total - 8 Hours 
+
+
+***
+***
+***
+
+
+## Overall Total - 103 Hours
