@@ -205,4 +205,4 @@ Worked on replicating all resources related to Civil Discourse Map (currently in
 ***
 
 
-## Overall Total - 103 Hours
+## Overall Total - 104 Hours
