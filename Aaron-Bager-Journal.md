@@ -240,4 +240,10 @@ Made small fixes to site for unveiling.
 
 Worked on code clean up
 
+# 03/30/2021
+
+More work on code cleanup; getting it actually merged into the test branch. 
+
+Looking into scheduling lambda functions 
+
 ## Total 109.75 Hours 
