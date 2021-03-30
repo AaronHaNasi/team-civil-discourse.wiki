@@ -236,4 +236,8 @@ Met with sponsor
 
 Made small fixes to site for unveiling. 
 
-## Total 108.25 Hours 
+# 03/29/2021 (1.5 Hours)
+
+Worked on code clean up
+
+## Total 109.75 Hours 
