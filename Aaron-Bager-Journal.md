@@ -240,10 +240,12 @@ Made small fixes to site for unveiling.
 
 Worked on code clean up
 
-# 03/30/2021 (0.75 Hours)
+# 03/30/2021 (1.50 Hours)
 
 More work on code cleanup; getting it actually merged into the test branch. 
 
 Looking into scheduling lambda functions 
 
-## Total 110.50 Hours 
+Updating code so it pulls from now AWS account, added PROD and DEV comments 
+
+## Total 111.25 Hours 
