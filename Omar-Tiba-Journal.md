@@ -86,5 +86,40 @@ Installed @mui-treasury/styles onto my git branch to begin working with it, but 
 ## 2/28/2021 (2 hours)
 Met with the group to begin working on the presentation. 
 
-## Total 46.50 hours
+##3/10/2021 (.5 hours)
+Met with our sponsor 
+
+## 3/14/2021 (3 hours)
+Worked on adding different colorblind themes to the legend with Nick. 
+
+Added different menu items on the legend for protan, deuter, and a default colorblindness mode, and successfully got the legend to switch colors when clicked by the user.  
+
+##3/15/2021 (3 hours)
+Continued work on the colorblindness settings. Attempted to have the map change colors when a user selects an option from the legend. Running into problems where GeoJSON isn't updating
+
+##3/16/2021 (5 hours)
+Met with the entire group to add some finishing touches to the sprint. Got help from Stephen on possible ways to change the color of the map. In the end we couldn't get it that night and he took the task of trying to get it to work.
+
+##3/17/2021 (.5 hours)
+Meeting with our sponsor to discuss what still needs to be done before the launch date.
+
+##3/21/2021 (1 hour)
+Pushed a date format for the articles to the testing branch.
+
+##3/22/2021 (1.5 hours)
+Another meeting with our sponsor before the launch date.
+
+Added about us changes to the testing branch. Simple grammar mistakes.
+
+Worked on the sprint report.
+
+##3/24/2021 (.5 hours)
+Final meeting with the sponsor before the symposium launch.
+
+##3/25/2021 (2 hours) 
+Attended the civil discourse symposium for the launch of the civil discourse map. 
+
+## Total 64.50 hours
+
+
 
