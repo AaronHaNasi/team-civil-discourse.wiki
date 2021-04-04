@@ -248,4 +248,12 @@ Looking into scheduling lambda functions
 
 Updating code so it pulls from now AWS account, added PROD and DEV comments 
 
-## Total 111.25 Hours 
+## 03/02/2021 (2 Hours)
+
+Worked on automating population data: going to use one lambda function and just update all countries in there
+
+## 03/03/2021
+
+Finished populationa utomation; also fixed country codes in database where applicable 
+
+## Total 114.75 Hours 
