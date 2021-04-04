@@ -7,6 +7,7 @@
 	* [Sprint Report 3](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Sprint-Report-3)
 * Sprint Presentations
 	* [Sprint 2 Presentation](https://docs.google.com/presentation/d/1BSLnPYM6UnNj2gwANxw96e-HqbeZx97O-TML2I7bE1o/edit?usp=sharing)
+	* [Sprint 4 Presentation](https://docs.google.com/presentation/d/1U6L9YpzjxxvDvDQ-idejcVBkFTQxrJyZYaOUozXwhY4/edit?usp=sharing)
 
 # Journals 
 * [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Aaron-Bager-Journal)
