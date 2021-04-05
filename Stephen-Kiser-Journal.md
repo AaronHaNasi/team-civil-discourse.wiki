@@ -211,7 +211,7 @@ Finished migrating all resources into GVSU account. Started creating resources f
 ## 03/31/21 (3 Hours)
 Finished creating Development AWS Environment. Need to add environment variables into app still. Migrated main Dynamo table to use 3 Character ISO Codes as key, kept 2 Char codes as attribute
 
-## Week 11 Total - 8 Hours 
+## Week 11 Total - 9 Hours 
 
 
-## Overall Total - 112 Hours
+## Overall Total - 113 Hours
