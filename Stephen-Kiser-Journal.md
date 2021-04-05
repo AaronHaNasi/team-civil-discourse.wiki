@@ -208,8 +208,8 @@ Worked on replicating all resources related to Civil Discourse Map (currently in
 ## 03/29/21 (6 Hours) 
 Finished migrating all resources into GVSU account. Started creating resources for Development environment.
 
-## 03/31/21 (2 Hours)
-Finished creating Development AWS Environment. Need to add environment variables into app still.
+## 03/31/21 (3 Hours)
+Finished creating Development AWS Environment. Need to add environment variables into app still. Migrated main Dynamo table to use 3 Character ISO Codes as key, kept 2 Char codes as attribute
 
 ## Week 11 Total - 8 Hours 
 
