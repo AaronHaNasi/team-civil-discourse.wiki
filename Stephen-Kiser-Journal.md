@@ -205,4 +205,13 @@ Worked on replicating all resources related to Civil Discourse Map (currently in
 ***
 
 
-## Overall Total - 104 Hours
+## 03/29/21 (6 Hours) 
+Finished migrating all resources into GVSU account. Started creating resources for Development environment.
+
+## 03/31/21 (2 Hours)
+Finished creating Development AWS Environment. Need to add environment variables into app still.
+
+## Week 11 Total - 8 Hours 
+
+
+## Overall Total - 112 Hours
