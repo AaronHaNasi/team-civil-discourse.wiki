@@ -260,4 +260,8 @@ Finished populationa utomation; also fixed country codes in database where appli
 
 Prepared for presentation, closed out sprint. Dealt with Heroku deployment issues 
 
-## Total 118.25 Hours 
+## 03/06/2021 (3 Hours)
+
+Trying to fix deployment issue to Heroku
+
+## Total 121.25 Hours 
