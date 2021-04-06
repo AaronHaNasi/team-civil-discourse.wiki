@@ -252,8 +252,12 @@ Updating code so it pulls from now AWS account, added PROD and DEV comments
 
 Worked on automating population data: going to use one lambda function and just update all countries in there
 
-## 03/03/2021
+## 03/03/2021 (2 Hours)
 
 Finished populationa utomation; also fixed country codes in database where applicable 
 
-## Total 114.75 Hours 
+## 03/05/2021 (1.5 Hours)
+
+Prepared for presentation, closed out sprint. Dealt with Heroku deployment issues 
+
+## Total 118.25 Hours 
