@@ -214,4 +214,15 @@ Finished creating Development AWS Environment. Need to add environment variables
 ## Week 11 Total - 9 Hours 
 
 
-## Overall Total - 113 Hours
+***
+***
+***
+
+
+## 04/05/21 (2 Hours) 
+Worked on presentation slides. Purchased and validated (w/ Aubrey's help) the new domain for map with Route53.
+
+## Week 12 Total - 2 Hours 
+
+
+## Overall Total - 115 Hours
