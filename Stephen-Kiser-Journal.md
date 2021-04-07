@@ -231,4 +231,4 @@ Got custom domain working with Heroku. Worked with Aubrey to verify Heroku accou
 ## Week 12 Total - 5 Hours 
 
 
-## Overall Total - 115 Hours
+## Overall Total - 117 Hours
