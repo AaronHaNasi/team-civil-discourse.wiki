@@ -220,9 +220,12 @@ Finished creating Development AWS Environment. Need to add environment variables
 
 
 ## 04/05/21 (2 Hours) 
-Worked on presentation slides. Purchased and validated (w/ Aubrey's help) the new domain for map with Route53.
+Worked on presentation slides. Purchased and validated (w/ Aubrey's help) the new domain for map with Route53. Rolled back last map deployment as errors were occurring.
 
-## Week 12 Total - 2 Hours 
+## 04/06/21 (1 Hours) 
+Imported Development Dynamo data into Prod
+
+## Week 12 Total - 3 Hours 
 
 
 ## Overall Total - 115 Hours
