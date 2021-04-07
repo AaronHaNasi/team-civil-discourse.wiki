@@ -225,7 +225,10 @@ Worked on presentation slides. Purchased and validated (w/ Aubrey's help) the ne
 ## 04/06/21 (1 Hours) 
 Imported Development Dynamo data into Prod
 
-## Week 12 Total - 3 Hours 
+## 04/07/21 (2 Hours) 
+Got custom domain working with Heroku. Worked with Aubrey to verify Heroku account with billing info. Still need to configure SSL for map.
+
+## Week 12 Total - 5 Hours 
 
 
 ## Overall Total - 115 Hours
