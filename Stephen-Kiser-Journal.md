@@ -228,7 +228,11 @@ Imported Development Dynamo data into Prod
 ## 04/07/21 (2 Hours) 
 Got custom domain working with Heroku. Worked with Aubrey to verify Heroku account with billing info. Still need to configure SSL for map.
 
-## Week 12 Total - 5 Hours 
+## 04/09/21 (3 Hours) 
+Started working with SSL certification only to run into blockers. Ultimately, I need to touch base with Professor Lowenstein and get his opinion, but the previous team kept us operating in the free tier of Heroku, and Heroku blocks SSL for Custom Domains unless you are not in the Free-Tier...
+Had call with Sponsor
+
+## Week 12 Total - 8 Hours 
 
 
-## Overall Total - 117 Hours
+## Overall Total - 120 Hours
