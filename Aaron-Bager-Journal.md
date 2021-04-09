@@ -264,4 +264,12 @@ Prepared for presentation, closed out sprint. Dealt with Heroku deployment issue
 
 Trying to fix deployment issue to Heroku
 
-## Total 121.25 Hours 
+## 03/07/2021 (1 Hours)
+
+Sprint 4 presentation
+
+## 03/07/2021 (1 Hours)
+
+Fixing article display; migration broke it. 
+
+## Total 123.25 Hours 
