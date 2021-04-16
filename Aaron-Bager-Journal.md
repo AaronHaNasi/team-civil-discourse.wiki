@@ -268,8 +268,16 @@ Trying to fix deployment issue to Heroku
 
 Sprint 4 presentation
 
-## 03/07/2021 (1 Hours)
+## 03/07/2021 (1.5 Hours)
 
 Fixing article display; migration broke it. 
 
-## Total 123.25 Hours 
+Met with sponsor
+
+## 03/15/2021 (2 Hours)
+
+Set up cloud watch for population; should be automated and runnign daily
+
+Began newscatcher migration for in the development enviornment
+
+## Total 125.75 Hours 
