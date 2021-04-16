@@ -274,10 +274,11 @@ Fixing article display; migration broke it.
 
 Met with sponsor
 
-## 03/15/2021 (2 Hours)
+## 03/15/2021 (2.5 Hours)
 
 Set up cloud watch for population; should be automated and runnign daily
 
 Began newscatcher migration for in the development enviornment
 
-## Total 125.75 Hours 
+Set up seperate heroku app for development; people can push their tests there instead of to the main app. 
+## Total 126.25 Hours 
