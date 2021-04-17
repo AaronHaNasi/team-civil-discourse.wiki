@@ -281,4 +281,13 @@ Set up cloud watch for population; should be automated and runnign daily
 Began newscatcher migration for in the development enviornment
 
 Set up seperate heroku app for development; people can push their tests there instead of to the main app. 
-## Total 126.25 Hours 
+
+## 03/17/2021 (2.5 Hours) 
+
+Writing documentation for next team; possible tasks, how our app works
+
+Figuring out why population wasn't updating; prod lambda function wasn't updated. Configured settings to prevent time out 
+
+Exploring world bank API 
+
+## Total 128.75 Hours 
