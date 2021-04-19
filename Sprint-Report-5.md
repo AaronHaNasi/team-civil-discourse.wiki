@@ -15,7 +15,7 @@ Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan
 
 
 ### Omar Tiba
-For this last sprint, the goal was to add comments to most of the files from the component folder, or at least as much as I could from how I understood the code worked. 
+For this sprint, the goal was to add comments to most of the files from the component folder, or at least as much as I could from how I understood the code worked. 
 
 ### Nicholas Sheehan
 
