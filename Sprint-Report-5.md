@@ -86,3 +86,5 @@ In this last sprint, there was a lot of more isolated work. However, we were sti
 
 
 ## Conclusion   
+
+We are wrapping up development and working on preparing for another team to continue our development. We are hoping to give them the tools to get farther than we did. We spoke with our Sponsor and gave him suggestions on how to proceed next semester if he would like to; we think it is possible to get more country articles, however, there may be some work that has to be done with Machine Learning. 
