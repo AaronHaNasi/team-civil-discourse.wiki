@@ -294,4 +294,8 @@ Exploring world bank API
 
 Working with newscatcher: stayed with news api because of lack of needed parameters: images and publishing source. 
 
-## Total 131.25 Hours 
+## 03/19/2021 (2 Hours) 
+
+Working on final checklist, sprint report and evals. 
+
+## Total 133.25 Hours 
