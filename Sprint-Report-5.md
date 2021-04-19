@@ -63,7 +63,7 @@ Our primary task for the final sprint is to complete presentation materials as w
 
 
 ### Omar Tiba
-
+For my last tasks I will be continuing to comment some of the component files that I was unable to get to in preparation for the next group. 
 
 ### Nicholas Sheehan
 
