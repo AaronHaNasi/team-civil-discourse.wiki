@@ -243,10 +243,24 @@ Had call with Sponsor, got approval for Upgrading Heroku and then reached out to
 ## 04/14/21 (3 Hours) 
 Got approval for upgrade, worked on upgrading custom domain to have SSL Certification
 
-## 04/16/21 (3 Hours) 
+## 04/16/21 (4 Hours) 
 Beat my head against a wall getting SSL certification for the naked domain (civildiscoursemap.com). Finally got it working. Heroku provides SSL certification, and in AWS I have a static site redirecting all requests at naked domain into the root domain (www.civildiscoursemap.com) which then reverts to Heroku's SSL.
 
-## Week 13 Total - 6 Hours 
+## 04/18/21 (1.5 Hours) 
+Filled out Abstract Template for final presentation and also verified Aaron's implementation of the Cloudwatch Trigger.
+
+## Week 13 Total - 8.5 Hours 
 
 
-## Overall Total - 127 Hours
+***
+***
+***
+
+
+## 04/19/21 (1 Hours) 
+Filled out Sprint Report
+
+## Week 14 Total - 1 Hours 
+
+
+## Overall Total - 129.5 Hours
