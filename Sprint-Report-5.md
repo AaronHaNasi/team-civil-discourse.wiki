@@ -80,6 +80,7 @@ Our final tasks will be documentation and preparation for our final presentation
 ## Update of Burndown chart
 
 
+![Sprint 5 - Burndown Chart](https://github.com/AaronHaNasi/team-civil-discourse/blob/master/wiki-assets/burndown5.png)
 
 
 
