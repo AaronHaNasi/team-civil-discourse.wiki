@@ -9,7 +9,7 @@ Prepared by Aaron Bager, Stephen Kiser, Omar Tiba, Nicholas Sheehan
 
 ### Aaron Bager
 
-
+I planned on migrating from NewsAPI to NewsCatcher in the AWS Lambda we have for getting news articles. I also was to get some simple documentation for the next team to use to better understand the code. I also created a second heroku app for testing the app in development stages so the main app can stay up and running at all times. Finally, I was to schedule the Lambda we had to update population data to run every day. 
 
 ### Stephen Kiser
 For this sprint, my main priority was in getting our custom domain up and running, specifically **with** HTTPS and SSL encryption
@@ -25,7 +25,6 @@ For this sprint, the goal was to add comments to most of the files from the comp
 
 ### Aaron Bager
 
-
 ### Stephen Kiser
 In the end, I was able to complete the custom domain, and it is now available at [https://www.civildiscoursemap.com/](https://www.civildiscoursemap.com/), however it wasn't without complications
 
@@ -40,6 +39,10 @@ I was able to add comments to 8 out of the 12 component files. For the ones I di
 
 ### Aaron Bager
  
+While I was able to complete the migration to NewsCatcher, I discovered it did not meet our needs like NewsAPI did. I however, left the code in case the next team wishes to use that instead of NewsAPI as it has a wider array of sources. The number of sources is what made NewsAPI undesirable in the end, as we were not able to get enough articles on the specific topic that our sponsor wanted. This prevented us from expanding the articles to other countries; while this can be done easily, the articles will not be related to the topic of civil discourse. 
+
+I was able to get the population updating, so now this lambda runs once a day.
+
 
 ### Stephen Kiser
 In implementing the custom domain, I encountered a number of problems. First, the previous team never verified the Heroku account, as well as they never broke out of the free-tier. As such, I needed to get approval for bumping into the cheapest paid tier, as SSL Certificate handling does not work in the free-tier. Second, I ran into much complication in getting the naked domain operational (the domain with**out** "www.") as Heroku does not support Automatic SSL Certificate handling for wildcard domains, and AWS Route 53 does not support CNAME records at the root of a domain (ie - the naked domain). In the end, I was able to create a workaround by having an S3 Bucket operate as a static website who's sole purpose is forwarding to [https://www.civildiscoursemap.com/](https://www.civildiscoursemap.com/), and then have an "A Record" for the root of the domain point to that S3 Bucket.
