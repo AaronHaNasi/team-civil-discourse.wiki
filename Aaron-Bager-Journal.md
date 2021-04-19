@@ -282,7 +282,7 @@ Began newscatcher migration for in the development enviornment
 
 Set up seperate heroku app for development; people can push their tests there instead of to the main app. 
 
-## 03/17/2021 (2.5 Hours) 
+## 03/17/2021 (3 Hours) 
 
 Writing documentation for next team; possible tasks, how our app works
 
@@ -290,4 +290,8 @@ Figuring out why population wasn't updating; prod lambda function wasn't updated
 
 Exploring world bank API 
 
-## Total 128.75 Hours 
+## 03/18/2021 (3 Hours)
+
+Working with newscatcher: stayed with news api because of lack of needed parameters: images and publishing source. 
+
+## Total 131.25 Hours 
