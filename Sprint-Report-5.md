@@ -19,6 +19,7 @@ For this sprint, my main priority was in getting our custom domain up and runnin
 For this sprint, the goal was to add comments to most of the files from the component folder, or at least as much as I could from how I understood the code worked. 
 
 ### Nicholas Sheehan
+My goal for this sprint was to find and document any remaining bugs and to try to reach one of our stretch goals of automating the civil discourse rankings.
 
 
 ## Progress Reflection
@@ -37,6 +38,7 @@ In the end, I was able to complete the custom domain, and it is now available at
 I was able to add comments to 8 out of the 12 component files. For the ones I didn't comment, it was because I lacked an understanding of how the code fully worked and didn't want to comment incorrect information. 
 
 ### Nicholas Sheehan
+After testing our code from this sprint the map seems to be running as intended with no bugs that prevent the map from displaying correctly. However, given the abstract rankings of civil discourse we were unable to automate the rankings. This feature will have to be implemented with the next group that works on the map.
 
 
 ## Problems Encountered
@@ -55,6 +57,7 @@ In implementing the custom domain, I encountered a number of problems. First, th
 Some problems encountered involved trying to comment higher level code that I didn't understand. For now I decided to leave it uncommented, however most of the files left uncommented where files we touched very little or not at all as a group. Areas that took me the most to comment required me to look up additional api resources to further understand what was happening in the code. Some were also rather small with only few lines of code.  
 
 ### Nicholas Sheehan
+There was no problems when searching for bugs within the code. However, as stated before, we were unable to make an accurate algorithm to rank each country's level of discourse. This feature will be documented and presented to the next development group.
 
 
 
@@ -72,7 +75,7 @@ Our primary task for the final sprint is to complete presentation materials as w
 For my last tasks I will be continuing to comment some of the component files that I was unable to get to in preparation for the next group. 
 
 ### Nicholas Sheehan
-
+Our final tasks will be documentation and preparation for our final presentation.
 
 ## Update of Burndown chart
 
