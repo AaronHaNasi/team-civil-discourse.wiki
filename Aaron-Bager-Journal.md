@@ -298,4 +298,8 @@ Working with newscatcher: stayed with news api because of lack of needed paramet
 
 Working on final checklist, sprint report and evals. 
 
-## Total 133.25 Hours 
+## 03/21/2021 (3 Hours)
+
+Poster slide work
+
+## Total 136.25 Hours 
