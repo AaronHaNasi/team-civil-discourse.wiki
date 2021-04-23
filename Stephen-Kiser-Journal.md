@@ -260,7 +260,10 @@ Filled out Abstract Template for final presentation and also verified Aaron's im
 ## 04/19/21 (1 Hours) 
 Filled out Sprint Report
 
-## Week 14 Total - 1 Hours 
+## 04/23/21 (4 Hours)
+Refined Poster Slides, Recorded Lightning Talk
+
+## Week 14 Total - 5 Hours 
 
 
-## Overall Total - 129.5 Hours
+## Overall Total - 133.5 Hours
