@@ -11,7 +11,7 @@
 	* [Sprint 4 Presentation](https://docs.google.com/presentation/d/1U6L9YpzjxxvDvDQ-idejcVBkFTQxrJyZYaOUozXwhY4/edit?usp=sharing)
 * [Poster Slides](https://docs.google.com/presentation/d/1YLCUJHEykE7zGnHGMBeVRpZ5v-5zckpEXH97SOVKBhs/edit?usp=sharing)
 * [Lightning Talk](https://drive.google.com/file/d/1htjxMS8ewCIvPsfoIcbTR_p4mhUxzExo/view?usp=sharing)
-
+* [Final Sponsor Acceptance Form](https://drive.google.com/file/d/1pPtVlma-QCXAZN5f3OS1Wz0QvXpXSmyW/view?usp=sharing)
 
 # Journals 
 * [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Aaron-Bager-Journal)
