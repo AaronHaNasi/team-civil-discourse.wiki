@@ -119,7 +119,31 @@ Final meeting with the sponsor before the symposium launch.
 ## 3/25/2021 (2 hours) 
 Attended the civil discourse symposium for the launch of the civil discourse map. 
 
-## Total 64.50 hours
+## 3/31/2021 (1.5 hours)
+Added two new fields for freedom of speech and freedom of press in a countries info component. Did a little bit of research into possible values for the two new fields and found data from Press Freedom index, and Human Freedom Index, and labeled the fields as such with N/A for data. This will probably be changed in the future.
+
+## 4/3/2021 (2 hours)
+Began coding JS component files. Finished comments for AboutUs.js as well as App.js
+
+## 4/5/2021 (.75 hours)
+Worked on Sprint 4 presentation 
+
+## 4/7/2021 (.25 hours)
+Presented Sprint 4 presentation to class 
+
+## 4/9/2021 (1.5 hours)
+Added more comments to JS component files. Specifically added comments to ArticleCard.js and InfoCard.js
+
+## 4/11/2021 (1.5 hours) 
+More comments to JS component files. Specifically Country.js and MappWrapper.js
+
+## 4/12/2021 (2 hours)
+Added some comments to Legend.js and ColorMap.js. Needed to do additional research into React components to understand some of the more complexities in the code such as onClick listeners.
+
+## 4/19/2021 (1 hour)
+Created spot for sprint 5 in the wiki and added to my fields. 
+
+## Total 74.00 hours
 
 
 
