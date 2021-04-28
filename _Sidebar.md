@@ -14,7 +14,6 @@
 * [Final Report](https://docs.google.com/document/d/1gytv-jK4g_XcNQ_K8cib2xl6fcOWQqXaR7ZMllZ4HKI/edit?usp=sharing)
 * [Demo Video](https://drive.google.com/file/d/19cxmtXDZQ4JE447dItvO-RtTmz-v6MMN/view?usp=sharing)
 * [Final Sponsor Acceptance Form](https://drive.google.com/file/d/1pPtVlma-QCXAZN5f3OS1Wz0QvXpXSmyW/view?usp=sharing)
-* [Final Report](https://docs.google.com/document/d/1gytv-jK4g_XcNQ_K8cib2xl6fcOWQqXaR7ZMllZ4HKI/edit?usp=sharing)
 
 # Journals 
 * [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil-discourse/wiki/Aaron-Bager-Journal)
