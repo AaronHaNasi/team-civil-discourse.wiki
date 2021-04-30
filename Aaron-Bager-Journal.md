@@ -302,4 +302,12 @@ Working on final checklist, sprint report and evals.
 
 Poster slide work
 
-## Total 136.25 Hours 
+## 03/27/2021 (2 Hours)
+
+Final Report
+
+## 03/28/2021 (2 Hours)
+
+Final report, poster session
+
+## Total 140.25 Hours 
